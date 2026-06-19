@@ -72,6 +72,7 @@ with pkgs; [
   haskellPackages.hasktags
   hledger
   hledger-ui
+  hledger-web
   htop
   imagemagick
   inkscape
