@@ -57,6 +57,14 @@ self: super: {
     };
   });
 
+  hledger-ui = super.hledger-ui.overrideAttrs (old: {
+    nativeBuildInputs = (old.nativeBuildInputs or []) ++ [ super.makeWrapper ];
+    postFixup = (old.postFixup or "") + ''
+      wrapProgram $out/bin/hledger-ui \
+        --run 'case "$TERM" in alacritty-direct) export TERM=alacritty;; esac'
+    '';
+  });
+
   interactive-editor = super.callPackage ./interactive-editor { };
 
   linuxPackages = (super.linuxPackagesFor super.linuxPackages.kernel).extend (
