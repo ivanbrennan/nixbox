@@ -35,6 +35,11 @@ then
     # NOTE: does this break mouse selection in less?
 fi
 
+if [ -e $HOME/Documents/finance/ledger/all.journal ]
+then
+    export LEDGER_FILE=$HOME/Documents/finance/ledger/all.journal
+fi
+
 # https://github.com/weechat/weechat/issues/1364#issuecomment-1908521326
 # https://github.com/weechat/weechat/issues/1701
 weechat() {
