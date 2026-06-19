@@ -82,6 +82,7 @@ with pkgs; [
   kubernetes-helm
   libnotify
   libqalculate
+  libreoffice
   lshw
   lsof
   lsscsi
