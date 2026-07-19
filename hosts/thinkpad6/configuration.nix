@@ -19,6 +19,9 @@
   };
 
   networking.hostName = "thinkpad6"; # Define your hostname.
+  networking.extraHosts = ''
+    192.168.5.178 thinkpad9
+  '';
 
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
