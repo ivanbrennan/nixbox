@@ -16,14 +16,14 @@ local shared_config = {
 hydra({
   name = 'horizontal-scroll',
   hint = ' ↔ ',
-  mode = 'n',
+  mode = { 'n', 'v' },
   body = 'z',
   heads = {
     { 'L', 'zL', { desc = false } },
     { 'l', 'zl', { desc = false } },
     { 'h', 'zh', { desc = false } },
     { 'H', 'zH', { desc = false } },
-    { '<Esc>', nil, { exit = true, desc = false } },
+    { '<Esc>', '<Esc>', { exit = true, desc = false } },
   },
   config = shared_config,
 })
