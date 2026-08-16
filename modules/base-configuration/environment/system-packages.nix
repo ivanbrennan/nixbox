@@ -71,6 +71,8 @@ with pkgs; [
   graphviz
   haskellPackages.hasktags
   hledger
+  hledger-check-fancyassertions
+  hledger-interest
   hledger-ui
   hledger-web
   htop
