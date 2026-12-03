@@ -25,6 +25,11 @@
     };
   };
 
+
+  # https://discourse.nixos.org/t/is-nixos-affected-by-copy-fail-edit-yes-it-is/77317/7
+  # copy.fail mitigation, until we're on a kernel that has it patched
+  boot.extraModprobeConfig = "install algif_aead /bin/false";
+
   virtualisation.libvirtd.enable = true;
 
   # NOTE: I added the following line while trying to get bluetooth headphones to
