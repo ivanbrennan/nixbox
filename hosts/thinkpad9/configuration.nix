@@ -8,7 +8,6 @@
 
   networking.hostName = "thinkpad9";
   networking.extraHosts = ''
-    127.0.0.1 local.odeko.com
     192.168.5.174 thinkpad6
   '';
   security.pki.certificateFiles = [ ./localCA.pem ];

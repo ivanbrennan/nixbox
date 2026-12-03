@@ -2,7 +2,6 @@
 
 let
   pia-server = import ./pia-server.nix;
-  odeko-server = import ./odeko-server.nix;
 in
 {
   servers = {
@@ -22,6 +21,5 @@ in
       remotePort = 1198;
       inherit secrets;
     };
-    odeko = odeko-server { inherit secrets; };
   };
 }
