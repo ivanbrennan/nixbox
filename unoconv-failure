@@ -1,0 +1,47 @@
+warning: the following units failed: docspell-joex.service, docspell-restserver.service, unoconv.service
+× unoconv.service - Unoconv Listener
+     Loaded: loaded (/etc/systemd/system/unoconv.service; enabled; preset: ignored)
+     Active: failed (Result: exit-code) since Sun 2025-11-02 16:26:23 EST; 3s ago
+   Duration: 97ms
+ Invocation: 4e37acc8ecce47d7bba02c4c65cac700
+    Process: 1462399 ExecStart=/nix/store/fhi8qzy3incll5wl3qng60b9zky9w0hb-unit-script-unoconv-start/bin/unoconv-start (code=exited, status=1/FAILURE)
+   Main PID: 1462399 (code=exited, status=1/FAILURE)
+         IP: 0B in, 0B out
+         IO: 0B read, 0B written
+   Mem peak: 9.5M
+        CPU: 71ms
+
+Nov 02 16:26:23 thinkpad9 systemd[1]: unoconv.service: Scheduled restart job, restart counter is at 5.
+Nov 02 16:26:23 thinkpad9 systemd[1]: unoconv.service: Start request repeated too quickly.
+Nov 02 16:26:23 thinkpad9 systemd[1]: unoconv.service: Failed with result 'exit-code'.
+Nov 02 16:26:23 thinkpad9 systemd[1]: Failed to start Unoconv Listener.
+Command 'systemd-run -E LOCALE_ARCHIVE -E NIXOS_INSTALL_BOOTLOADER --collect --no-ask-password --pipe --quiet --service-type=exec --unit=nixos-rebuild-switch-to-configuration /nix/store/qhzb8jvy8fb1i525sv5jw24bzmrsmgm1-nixos-system-thinkpad9-25.11.20251031.2fb006b/bin/switch-to-configuration test' returned non-zero exit status 4.
+
+
+Sep 08 16:37:13 thinkpad9 unoconv-start[1609]: /nix/store/y89cmj33qmlm6fw4yv7dy8jzwd8z6b19-unoconv-0.9.0/bin/.unoconv-wrapped:19: Deprecati>
+Sep 08 16:37:13 thinkpad9 unoconv-start[1609]:   from distutils.version import LooseVersion
+Nov 02 16:26:18 thinkpad9 unoconv-start[1556]: Session terminated, terminating shell...
+Nov 02 16:26:18 thinkpad9 unoconv-start[1609]: Error: Exiting on SIGTERM
+Nov 02 16:26:18 thinkpad9 unoconv-start[1609]: Start listener on 127.0.0.1:2002
+Nov 02 16:26:19 thinkpad9 unoconv-start[1556]:  ...terminated.
+Nov 02 16:26:22 thinkpad9 unoconv-start[1461780]: Traceback (most recent call last):
+Nov 02 16:26:22 thinkpad9 unoconv-start[1461780]:   File "/nix/store/10wp37rb5mbvfx252y46zh8macqd9fy3-unoconv-0.9.0/bin/.unoconv-wrapped", >
+Nov 02 16:26:22 thinkpad9 unoconv-start[1461780]:     from distutils.version import LooseVersion
+Nov 02 16:26:22 thinkpad9 unoconv-start[1461780]: ModuleNotFoundError: No module named 'distutils'
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462040]: Traceback (most recent call last):
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462040]:   File "/nix/store/10wp37rb5mbvfx252y46zh8macqd9fy3-unoconv-0.9.0/bin/.unoconv-wrapped", >
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462040]:     from distutils.version import LooseVersion
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462040]: ModuleNotFoundError: No module named 'distutils'
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462234]: Traceback (most recent call last):
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462234]:   File "/nix/store/10wp37rb5mbvfx252y46zh8macqd9fy3-unoconv-0.9.0/bin/.unoconv-wrapped", >
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462234]:     from distutils.version import LooseVersion
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462234]: ModuleNotFoundError: No module named 'distutils'
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462307]: Traceback (most recent call last):
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462307]:   File "/nix/store/10wp37rb5mbvfx252y46zh8macqd9fy3-unoconv-0.9.0/bin/.unoconv-wrapped", >
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462307]:     from distutils.version import LooseVersion
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462307]: ModuleNotFoundError: No module named 'distutils'
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462411]: Traceback (most recent call last):
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462411]:   File "/nix/store/10wp37rb5mbvfx252y46zh8macqd9fy3-unoconv-0.9.0/bin/.unoconv-wrapped", >
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462411]:     from distutils.version import LooseVersion
+Nov 02 16:26:22 thinkpad9 unoconv-start[1462411]: ModuleNotFoundError: No module named 'distutils'
+lines 41-75/75 (END)
