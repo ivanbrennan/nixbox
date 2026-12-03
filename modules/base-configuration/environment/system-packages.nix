@@ -27,6 +27,7 @@ with pkgs; [
   cdparanoia
   channel-search
   chromium
+  claude-code
   cmus
   computables
   conky
